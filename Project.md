@@ -21,8 +21,8 @@ Create different users for Movie Audiences and Publishers.
 
 # Domain Objects
 1.movies/trailers
-2.reviews
-3.music
+2.favorite movie collections
+3.Movie songs
 
 
 
@@ -66,7 +66,17 @@ Create different users for Movie Audiences and Publishers.
 3. Watch movies, trailers and pictures and listen to music;
    Write reviews;
    create favorite movie collection;
-   Ask questions.# 
+   Ask questions.
+
+# Relations with other domain objects
+1. A movie can be put in different collections;
+   A movie has many songs.
+
+2. A collection has many movies;
+   A collection has many songs.
+
+3. A song can be put in different collections;
+   A song can be embedded in different movies.
 
 
 
