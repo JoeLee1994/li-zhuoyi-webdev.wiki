@@ -1,7 +1,4 @@
-![](https://github.com/JoeLee1994/li-zhuoyi-webdev/blob/master/public/project/design%20diagram.png?raw=true)
-#  Description
-1. 3 users admin, movie publisher and movie audience
-2. 3 domain objects; movies, reviews and songs
+![](https://raw.githubusercontent.com/JoeLee1994/li-zhuoyi-webdev/a96f2ec33e10b4f95e4886112125bc0c9ab7e4f5/public/project/design%20diagram.png)d songs
 3. Admin can CRUD other 2 users and all domain objects.
    Movie publisher can send requests to admin to post movies and songs to audience and they can watch reviews. 
    Movie audience can send write reviews, listen to songs and watch movie information and they can create movie 
