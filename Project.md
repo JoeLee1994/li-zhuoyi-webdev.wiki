@@ -20,9 +20,9 @@ Movie audience can share their ideas towards movies and interact with movie publ
 Create different users for Movie Audiences and Publishers.
 
 # Domain Objects
-1.movies/trailers
-2.favorite movie collections
-3.Movie songs
+1.movies
+2.reviews
+3.country
 
 
 
@@ -36,10 +36,8 @@ Create different users for Movie Audiences and Publishers.
    Delete movies which are not good for audience and society;
    List/create/remove/update Movie publishers and Movie audiences.
 
-2. publish movie trailers;
-   publish movie music;
-   publish movie pictures;
-   answer questions from audience.
+2. publish movie information;
+   
 
 3. create favorite movie collection;
    write movie reviews;
