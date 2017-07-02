@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/JoeLee1994/li-zhuoyi-webdev/a96f2ec33e10b4f95e4886112125bc0c9ab7e4f5/public/project/design%20diagram.png)
+![](https://raw.githubusercontent.com/JoeLee1994/li-zhuoyi-webdev/21a2cf644c3a1b40514f3c9e2873eb3dcb1c8049/public/project/diagram.png)
 
 # Description
 1. 3 users admin, movie publisher and movie audience （all of them are person）
